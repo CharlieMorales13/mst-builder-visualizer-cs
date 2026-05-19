@@ -1,0 +1,307 @@
+{
+  "communities": {
+    "0": [
+      "bool",
+      "form1_cs",
+      "int",
+      "timer",
+      "winformsapp1_form1_form1",
+      "winformsapp1_form1_form1_buttonclear_click",
+      "winformsapp1_form1_form1_buttondeletenode_click",
+      "winformsapp1_form1_form1_buttoninsertnode_click",
+      "winformsapp1_form1_form1_buttonprim_click",
+      "winformsapp1_form1_form1_buttonrandomgraph_click",
+      "winformsapp1_form1_form1_buttonreset_click",
+      "winformsapp1_form1_form1_drawedge",
+      "winformsapp1_form1_form1_edgeexists",
+      "winformsapp1_form1_form1_form1_formclosing",
+      "winformsapp1_form1_form1_form1_load",
+      "winformsapp1_form1_form1_form1_mousedown",
+      "winformsapp1_form1_form1_form1_mousemove",
+      "winformsapp1_form1_form1_form1_mouseup",
+      "winformsapp1_form1_form1_getnodeatmouseposition",
+      "winformsapp1_form1_form1_onpaint",
+      "winformsapp1_form1_form1_prim",
+      "winformsapp1_form1_form1_primalg",
+      "winformsapp1_form1_form1_timer_tick",
+      "winformsapp1_form1_winformsapp1"
+    ],
+    "1": [
+      "combobox",
+      "createedgeform_cs",
+      "form",
+      "form1",
+      "form2_cs",
+      "list",
+      "node",
+      "point",
+      "selectnodeform_cs",
+      "textbox",
+      "winformsapp1_createedgeform_createedgeform",
+      "winformsapp1_createedgeform_createedgeform_button1_click",
+      "winformsapp1_createedgeform_createedgeform_createedge",
+      "winformsapp1_createedgeform_winformsapp1",
+      "winformsapp1_form2_form2",
+      "winformsapp1_form2_form2_button1_click",
+      "winformsapp1_form2_form2_form2_load",
+      "winformsapp1_form2_winformsapp1",
+      "winformsapp1_selectnodeform_selectnodeform",
+      "winformsapp1_selectnodeform_selectnodeform_button1_click",
+      "winformsapp1_selectnodeform_winformsapp1"
+    ],
+    "2": [
+      "createedgeform_CreateEdge",
+      "createedgeform_CreateEdgeForm",
+      "edge_Edge",
+      "edge_RemoveEdge",
+      "form1_DrawEdge",
+      "form1_EdgeExists",
+      "form1_Form1",
+      "form1_MouseDown",
+      "form1_Prim",
+      "form1_Primalg",
+      "form1designer_Form1Designer",
+      "form2_Form2",
+      "form2designer_Form2Designer",
+      "globalusings_GlobalUsings",
+      "node_Node",
+      "node_RemoveEdges",
+      "program_Program",
+      "rationale_mst_educational",
+      "resources_Resources",
+      "selectnodeform_SelectNodeForm"
+    ],
+    "3": [
+      "button",
+      "form1_designer_cs",
+      "form2_designer_cs",
+      "icontainer",
+      "label",
+      "winformsapp1_form1_designer_form1",
+      "winformsapp1_form1_designer_form1_dispose",
+      "winformsapp1_form1_designer_form1_initializecomponent",
+      "winformsapp1_form1_designer_winformsapp1",
+      "winformsapp1_form2_designer_form2",
+      "winformsapp1_form2_designer_form2_dispose",
+      "winformsapp1_form2_designer_form2_initializecomponent",
+      "winformsapp1_form2_designer_winformsapp1"
+    ],
+    "4": [
+      "node_cs",
+      "winformsapp1_node_node",
+      "winformsapp1_node_node_drawnode",
+      "winformsapp1_node_node_ispointinnode",
+      "winformsapp1_node_node_removeedges",
+      "winformsapp1_node_winformsapp1"
+    ],
+    "5": [
+      "imagen_author_carlos",
+      "imagen_author_hector",
+      "imagen_mst_algorithm",
+      "imagen_simulator_project",
+      "imagen_splash_screen",
+      "imagen_universidad_anahuac"
+    ],
+    "6": [
+      "edge_cs",
+      "winformsapp1_edge_edge",
+      "winformsapp1_edge_edge_drawedge",
+      "winformsapp1_edge_edge_removeedge",
+      "winformsapp1_edge_winformsapp1"
+    ],
+    "7": [
+      "cultureinfo",
+      "properties_resources_designer_cs",
+      "properties_resources_designer_resources",
+      "properties_resources_designer_winformsapp1_properties",
+      "resourcemanager"
+    ],
+    "8": [
+      "sin_titulo_1_author_carlos",
+      "sin_titulo_1_author_hector",
+      "sin_titulo_1_mst_simulator",
+      "sin_titulo_1_splash_screen",
+      "sin_titulo_1_universidad_anahuac"
+    ],
+    "9": [
+      "program_cs",
+      "winformsapp1_program_program",
+      "winformsapp1_program_program_main",
+      "winformsapp1_program_winformsapp1"
+    ],
+    "10": [
+      "edge_DrawEdge",
+      "form1_OnPaint",
+      "node_DrawNode"
+    ],
+    "11": [
+      "obj_debug_net6_0_windows_winformsapp1_assemblyinfo_cs"
+    ],
+    "12": [
+      "obj_debug_net6_0_windows_winformsapp1_globalusings_g_cs"
+    ],
+    "13": [
+      "obj_release_net6_0_windows_winformsapp1_assemblyinfo_cs"
+    ],
+    "14": [
+      "obj_release_net6_0_windows_winformsapp1_globalusings_g_cs"
+    ],
+    "15": [
+      "assemblyinfo_AssemblyInfo"
+    ]
+  },
+  "cohesion": {
+    "0": 0.11,
+    "1": 0.11,
+    "2": 0.15,
+    "3": 0.15,
+    "4": 0.33,
+    "5": 0.6,
+    "6": 0.4,
+    "7": 0.4,
+    "8": 0.7,
+    "9": 0.5,
+    "10": 0.67,
+    "11": 1.0,
+    "12": 1.0,
+    "13": 1.0,
+    "14": 1.0,
+    "15": 1.0
+  },
+  "gods": [
+    {
+      "id": "winformsapp1_form1_form1",
+      "label": "Form1",
+      "degree": 27
+    },
+    {
+      "id": "form1_Form1",
+      "label": "Form1 (Main Graph Canvas)",
+      "degree": 10
+    },
+    {
+      "id": "winformsapp1_createedgeform_createedgeform",
+      "label": "CreateEdgeForm",
+      "degree": 9
+    },
+    {
+      "id": "node_Node",
+      "label": "Node (Graph Vertex)",
+      "degree": 7
+    },
+    {
+      "id": "winformsapp1_form1_designer_form1",
+      "label": "Form1",
+      "degree": 5
+    },
+    {
+      "id": "winformsapp1_form2_form2",
+      "label": "Form2",
+      "degree": 5
+    },
+    {
+      "id": "winformsapp1_form2_designer_form2",
+      "label": "Form2",
+      "degree": 5
+    },
+    {
+      "id": "winformsapp1_selectnodeform_selectnodeform",
+      "label": "SelectNodeForm",
+      "degree": 5
+    },
+    {
+      "id": "edge_Edge",
+      "label": "Edge (Graph Edge)",
+      "degree": 5
+    },
+    {
+      "id": "form1_Prim",
+      "label": "Prim Algorithm (MST Interactive Traversal)",
+      "degree": 5
+    }
+  ],
+  "surprises": [
+    {
+      "source": "Form1",
+      "target": "Button",
+      "source_files": [
+        "Form1.cs",
+        "Form2.Designer.cs"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "references",
+      "why": "connects across different repos/directories; bridges separate communities; peripheral node `Button` unexpectedly reaches hub `Form1`"
+    },
+    {
+      "source": "CreateEdgeForm",
+      "target": "Node",
+      "source_files": [
+        "CreateEdgeForm.cs",
+        "Form1.cs"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "references",
+      "why": "connects across different repos/directories; peripheral node `Node` unexpectedly reaches hub `CreateEdgeForm`"
+    },
+    {
+      "source": "CreateEdgeForm",
+      "target": "Point",
+      "source_files": [
+        "CreateEdgeForm.cs",
+        "Form1.cs"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "references",
+      "why": "connects across different repos/directories; peripheral node `Point` unexpectedly reaches hub `CreateEdgeForm`"
+    },
+    {
+      "source": "CreateEdgeForm",
+      "target": "ComboBox",
+      "source_files": [
+        "CreateEdgeForm.cs",
+        "SelectNodeForm.cs"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "references",
+      "why": "connects across different repos/directories; peripheral node `ComboBox` unexpectedly reaches hub `CreateEdgeForm`"
+    },
+    {
+      "source": "Form1",
+      "target": "List",
+      "source_files": [
+        "Form1.cs",
+        "SelectNodeForm.cs"
+      ],
+      "confidence": "EXTRACTED",
+      "relation": "references",
+      "why": "connects across different repos/directories; bridges separate communities"
+    }
+  ],
+  "questions": [
+    {
+      "type": "bridge_node",
+      "question": "Why does `Form1` connect `Community 0` to `Community 1`, `Community 3`?",
+      "why": "High betweenness centrality (0.196) - this node is a cross-community bridge."
+    },
+    {
+      "type": "bridge_node",
+      "question": "Why does `Button` connect `Community 3` to `Community 0`?",
+      "why": "High betweenness centrality (0.081) - this node is a cross-community bridge."
+    },
+    {
+      "type": "isolated_nodes",
+      "question": "What connects `WinFormsApp1`, `TextBox`, `WinFormsApp1` to the rest of the system?",
+      "why": "26 weakly-connected nodes found - possible documentation gaps or missing edges."
+    },
+    {
+      "type": "low_cohesion",
+      "question": "Should `Community 0` be split into smaller, more focused modules?",
+      "why": "Cohesion score 0.11 - nodes in this community are weakly interconnected."
+    },
+    {
+      "type": "low_cohesion",
+      "question": "Should `Community 1` be split into smaller, more focused modules?",
+      "why": "Cohesion score 0.11 - nodes in this community are weakly interconnected."
+    }
+  ]
+}
